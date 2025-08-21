@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AxelSocobos Activity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Fruit & Number Analyzer</h1>
+    <p class="note">Fill the inputs, click the buttons, and see results instantly.</p>
+
+    <section>
+      <h2>1. Variables & Arithmetic</h2>
+      <input type="text" id="nameInput" placeholder="Enter your name">
+      <input type="number" id="numberInput" placeholder="Enter a number">
+      <button onclick="runArithmetic()">Run Arithmetic</button>
+      <pre id="arithmeticResult" class="result"></pre>
+    </section>
+
+    <section>
+      <h2>2. Strings & Methods</h2>
+      <input type="text" id="sentenceInput" placeholder="Enter a short sentence">
+      <button onclick="runStrings()">Convert</button>
+      <pre id="stringResult" class="result"></pre>
+    </section>
+
+    <section>
+      <h2>3. If Statements & Ternary</h2>
+      <button onclick="checkNumber()">Check Number</button>
+      <pre id="checkResult" class="result"></pre>
+    </section>
+
+    <section>
+      <h2>4. Loops</h2>
+      <button onclick="runLoops()">Run Loops</button>
+      <pre id="loopResult" class="result"></pre>
+    </section>
+
+    <section>
+      <h2>5. Functions & Arrays</h2>
+      <input type="text" id="fruit1" placeholder="Favorite fruit #1">
+      <input type="text" id="fruit2" placeholder="Favorite fruit #2">
+      <input type="text" id="fruit3" placeholder="Favorite fruit #3">
+      <button onclick="runFruits()">Submit Fruits</button>
+      <pre id="fruitResult" class="result"></pre>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
